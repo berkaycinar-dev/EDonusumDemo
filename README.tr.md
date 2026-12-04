@@ -1,6 +1,6 @@
 **🌐 Language / Dil:** [English](README.md) | Türkçe
 
-# E-Dönüşüm Demo — E-Fatura, E-Arşiv Fatura ve E-İrsaliye (UBL-TR XML) Üretici
+# E-Dönüşüm Demo: E-Fatura, E-Arşiv Fatura ve E-İrsaliye (UBL-TR XML) Üretici
 
 ![C#](https://img.shields.io/badge/C%23-239120?logo=csharp&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-9.0-512BD4?logo=dotnet&logoColor=white)
@@ -117,7 +117,7 @@ Hazır örnekler [`Samples`](EDonusumDemo/Samples) klasöründedir: `sample-invo
 |------|-------|
 | Unvan | Zorunlu |
 | Vergi no | Zorunlu; tam 10 hane (VKN) veya 11 hane (TCKN); yalnızca rakam |
-| Telefon | Zorunlu; Türkiye biçimi. `03129111257`, `3129111257` ve `+903129111257` kabul edilir, `0 (312) 911 12 57` olarak saklanır |
+| Telefon | Zorunlu; Türkiye biçimi. `05551234567`, `5551234567` ve `+905551234567` kabul edilir, `0 (555) 123 45 67` olarak saklanır |
 | E-posta | Zorunlu; alan adında nokta bulunan geçerli adres; küçük harfle saklanır |
 
 ### Ürün
@@ -235,7 +235,7 @@ Server=(localdb)\MSSQLLocalDB;Database=EDonusumDemo;Trusted_Connection=True;
 > - `SQLEXPRESS` adlı varsayılan örneğe ve Windows Kimlik Doğrulamasına sahip SQL Server Express veya bağlantı cümlesini yönlendireceğiniz başka bir SQL Server
 > - İsteğe bağlı: ".NET masaüstü geliştirme" iş yüküyle Visual Studio 2022 sürüm 17.12 veya üzeri
 
-### Yöntem A — Visual Studio
+### Yöntem A: Visual Studio
 
 1. Depoyu klonlayın:
    ```bash
@@ -246,7 +246,7 @@ Server=(localdb)\MSSQLLocalDB;Database=EDonusumDemo;Trusted_Connection=True;
 4. SQL Server'ın çalıştığından emin olun (aşağıya bakın).
 5. **F5**'e basın.
 
-### Yöntem B — Komut satırı
+### Yöntem B: Komut satırı
 
 1. Depoyu klonlayıp proje klasörüne girin:
    ```bash

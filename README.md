@@ -1,6 +1,6 @@
 **🌐 Language / Dil:** English | [Türkçe](README.tr.md)
 
-# E-Dönüşüm Demo — e-Invoice, e-Archive Invoice and e-Waybill (UBL-TR XML) Generator
+# E-Dönüşüm Demo: e-Invoice, e-Archive Invoice and e-Waybill (UBL-TR XML) Generator
 
 ![C#](https://img.shields.io/badge/C%23-239120?logo=csharp&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-9.0-512BD4?logo=dotnet&logoColor=white)
@@ -117,7 +117,7 @@ Ready-made examples are in the [`Samples`](EDonusumDemo/Samples) folder: `sample
 |-------|------|
 | Title | Required |
 | Tax number | Required; exactly 10 digits (VKN) or 11 digits (TCKN); digits only |
-| Phone | Required; Turkish format. `03129111257`, `3129111257` and `+903129111257` are accepted and stored as `0 (312) 911 12 57` |
+| Phone | Required; Turkish format. `05551234567`, `5551234567` and `+905551234567` are accepted and stored as `0 (555) 123 45 67` |
 | Email | Required; valid address whose domain contains a dot; stored in lower case |
 
 ### Product
@@ -235,7 +235,7 @@ Server=(localdb)\MSSQLLocalDB;Database=EDonusumDemo;Trusted_Connection=True;
 > - SQL Server Express with a default instance named `SQLEXPRESS` and Windows Authentication, or another SQL Server you point the connection string to
 > - Optional: Visual Studio 2022 version 17.12 or later with the ".NET desktop development" workload
 
-### Method A — Visual Studio
+### Method A: Visual Studio
 
 1. Clone the repository:
    ```bash
@@ -246,7 +246,7 @@ Server=(localdb)\MSSQLLocalDB;Database=EDonusumDemo;Trusted_Connection=True;
 4. Make sure SQL Server is running (see below).
 5. Press **F5**.
 
-### Method B — Command line
+### Method B: Command line
 
 1. Clone the repository and go into the project folder:
    ```bash
